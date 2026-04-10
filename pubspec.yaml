@@ -1,0 +1,51 @@
+name: insurance_claims_web
+description: Production-grade Flutter Web application for AI-powered insurance claims management.
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.2
+  
+  # State Management
+  riverpod: ^2.4.0
+  flutter_riverpod: ^2.4.0
+  
+  # Routing
+  go_router: ^13.0.0
+  
+  # HTTP & Networking
+  dio: ^5.3.0
+  
+  # Fonts
+  google_fonts: ^6.0.0
+  
+  # Animations
+  lottie: ^3.0.0
+  flutter_animate: ^4.5.0
+  
+  # Icons
+  phosphor_flutter: ^2.1.0
+  
+  # Shimmer loading
+  shimmer: ^3.0.0
+  
+  # Utilities
+  intl: ^0.19.0
+  uuid: ^4.0.0
+  gap: ^3.0.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+  riverpod_generator: ^2.3.0
+  build_runner: ^2.4.0
+
+flutter:
+  uses-material-design: true
